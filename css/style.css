@@ -25,6 +25,10 @@ iframe[src*="datawrapper"] {
   padding: 20px;
   box-sizing: border-box;
 }
+/* Q1 圖表高度 */
+.chart-slot[data-slot="0"] iframe {
+  height: 540px !important;
+}
 
 /* ---------- 基本設定 ---------- */
 *,

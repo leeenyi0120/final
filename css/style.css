@@ -8,12 +8,12 @@
 
 /* ✏️ 顏色與字體：先決定一個強調色，其他盡量用灰階 */
 :root {
-  --ink: #3a2614;
-  --ink-soft: #7a5c3e;
-  --bg: #f6efe6;
-  --bg-alt: #efe5d8;
-  --line: #e2d4c4;
-  --accent: #8f5230;
+  --ink: #f3ebe0;
+  --ink-soft: #cdb9a3;
+  --bg: #2a1b10;
+  --bg-alt: #34231a;
+  --line: #4a3626;
+  --accent: #e0a173;
   --radius: 10px;
   --max-text: 680px;
   --font: "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", system-ui, sans-serif;

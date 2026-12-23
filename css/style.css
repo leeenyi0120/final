@@ -18,6 +18,13 @@
   --max-text: 680px;
   --font: "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", system-ui, sans-serif;
 }
+/* Datawrapper 圖表墊淺色卡片 */
+iframe[src*="datawrapper"] {
+  background: #f6efe6;
+  border-radius: var(--radius);
+  padding: 20px;
+  box-sizing: border-box;
+}
 
 /* ---------- 基本設定 ---------- */
 *,

@@ -27,7 +27,7 @@ iframe[src*="datawrapper"] {
 }
 /* Q1 圖表高度 */
 .chart-slot[data-slot="0"] iframe {
-  height: 370px !important;
+  height: 500px !important;
 }
 
 /* ---------- 基本設定 ---------- */
